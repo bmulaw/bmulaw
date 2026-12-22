@@ -17,7 +17,7 @@
 </div>
 <br>
 
-Hi, I am currently a **Master of Science in Computer Science & Data Science student @ Léonard de Vinci Engineering School (Paris)**
+Hi, I am currently pursuing my **MSc in Computer Science & Data Science student @ Léonard de Vinci Engineering School (Paris)**
 
 - 🖥️ Most recently, I was a software engineer at Google for 2.5 years and Bloomberg as a software engineer for 1.5 years (NYC)
 - 🗒️ I have also interned at Spotify and Goldman Sachs as a software engineer (Summer '21 and Summer '22)
